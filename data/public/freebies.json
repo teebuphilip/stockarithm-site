@@ -1,40 +1,36 @@
 {
   "schema_version": "v1",
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T04:04:53Z",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:06:30Z",
   "spotlight_1": {
-    "algo_id": "daily-jump-in-rss-news-counts-mentioning-corporate-hiring-fr",
-    "name": "Daily Jump In Rss News Counts Mentioning Corporate Hiring Freeze Signals Tech Sector Pullback",
+    "algo_id": "faber",
+    "name": "Faber Momentum Rotation",
     "family": "core_rotation",
-    "algo_type": "crazy",
-    "thesis_one_liner": "Recent momentum leader with 0.2% 30D return",
-    "ytd_pct": 0.0,
-    "ret_30d_pct": 0.22,
-    "status": "live_only",
-    "beat_spy": null,
-    "trade_count": 14,
-    "teaser_hook": "Alternative data experiment tracked live in public",
-    "source": "rolling"
+    "algo_type": "normal",
+    "thesis_one_liner": "Faber Momentum Rotation tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
+    "ytd_pct": 5.79,
+    "ret_30d_pct": -0.28,
+    "status": "backtest_weak",
+    "beat_spy": false,
+    "trade_count": 22,
+    "teaser_hook": "Academic sector rotation that beats passive indexing",
+    "source": "watchlist"
   },
   "spotlight_2": {
-    "algo_id": "ev-charger-network-expansion-sentiment-surge",
-    "name": "Ev Charger Network Expansion Sentiment Surge",
+    "algo_id": "weekly-spike-in-freight-logistics-rss-counts-for-last-mile-d",
+    "name": "Weekly Spike In Freight Logistics Rss Counts For Last-mile Delivery Delays Signals Industrial Sector Slowdown",
     "family": "core_rotation",
     "algo_type": "crazy",
     "thesis_one_liner": "Recent momentum leader with 0.1% 30D return",
     "ytd_pct": 0.0,
-    "ret_30d_pct": 0.14,
+    "ret_30d_pct": 0.12,
     "status": "live_only",
     "beat_spy": null,
-    "trade_count": 9,
+    "trade_count": 4,
     "teaser_hook": "Alternative data experiment tracked live in public",
     "source": "rolling"
   },
   "previous_14_days": [
-    "weekly-jump-in-freight-logistics-rss-news-count-for-rail-str",
-    "housing-permit-velocity",
-    "weekly-jump-in-freight-logistics-rss-news-count-for-rail-str",
-    "housing-permit-velocity",
     "insider-trading-signals",
     "high-yield-spread-regime",
     "mortgage-rate-housing-proxy",
@@ -44,13 +40,17 @@
     "uber-mobility",
     "dmsr",
     "daily-jump-in-rss-news-counts-mentioning-corporate-hiring-fr",
-    "ev-charger-network-expansion-sentiment-surge"
+    "ev-charger-network-expansion-sentiment-surge",
+    "mortgage-rate-housing-proxy",
+    "insider-trading-signals",
+    "faber",
+    "weekly-spike-in-freight-logistics-rss-counts-for-last-mile-d"
   ],
   "pool_stats": {
-    "total_pool_size": 17,
+    "total_pool_size": 16,
     "promoted_count": 0,
     "watchlist_count": 9,
-    "rolling_count": 8
+    "rolling_count": 7
   },
   "meta": {
     "anti_repeat_days": 14,

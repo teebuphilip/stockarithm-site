@@ -1,40 +1,36 @@
 {
   "schema_version": "v1",
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:04:27Z",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T12:05:39Z",
   "spotlight_1": {
-    "algo_id": "truck-tonnage",
-    "name": "Truck Tonnage Index",
-    "family": "freight_logistics",
-    "algo_type": "crazy",
-    "thesis_one_liner": "Truck Tonnage Index tests whether logistics activity can reveal real-economy demand shifts before they appear in sector ETF momentum.",
-    "ytd_pct": 4.14,
-    "ret_30d_pct": 0.18,
-    "status": "live_only",
-    "beat_spy": false,
-    "trade_count": 10,
-    "teaser_hook": "Alternative data experiment tracked live in public",
-    "source": "watchlist"
-  },
-  "spotlight_2": {
-    "algo_id": "finra-dark-pool-signal",
-    "name": "FINRA Dark Pool Signal",
+    "algo_id": "weekly-spike-in-google-trends-for-electric-vehicle-battery-r",
+    "name": "Weekly Spike In Google Trends For Electric Vehicle Battery Replacement Signals Consumer Stress Lifting Industrial Sector",
     "family": "core_rotation",
     "algo_type": "crazy",
-    "thesis_one_liner": "Recent momentum leader with 0.2% 30D return",
+    "thesis_one_liner": "Recent momentum leader with 0.0% 30D return",
     "ytd_pct": 0.0,
-    "ret_30d_pct": 0.17,
+    "ret_30d_pct": 0.04,
     "status": "live_only",
     "beat_spy": null,
-    "trade_count": 66,
+    "trade_count": 16,
+    "teaser_hook": "Alternative data experiment tracked live in public",
+    "source": "rolling"
+  },
+  "spotlight_2": {
+    "algo_id": "copper-price-crash-signals-industrial-capex-destruction",
+    "name": "Copper Price Crash Signals Industrial Capex Destruction",
+    "family": "core_rotation",
+    "algo_type": "crazy",
+    "thesis_one_liner": "Recent momentum leader with 0.1% 30D return",
+    "ytd_pct": 0.0,
+    "ret_30d_pct": 0.11,
+    "status": "live_only",
+    "beat_spy": null,
+    "trade_count": 4,
     "teaser_hook": "Alternative data experiment tracked live in public",
     "source": "rolling"
   },
   "previous_14_days": [
-    "daily-jump-in-rss-news-counts-mentioning-corporate-hiring-fr",
-    "ev-charger-network-expansion-sentiment-surge",
-    "mortgage-rate-housing-proxy",
-    "insider-trading-signals",
     "faber",
     "weekly-spike-in-freight-logistics-rss-counts-for-last-mile-d",
     "insider-trading-signals",
@@ -44,13 +40,17 @@
     "dmsr",
     "high-yield-spread-regime",
     "truck-tonnage",
-    "finra-dark-pool-signal"
+    "finra-dark-pool-signal",
+    "finra-dark-pool-signal",
+    "high-yield-spread-regime",
+    "weekly-spike-in-google-trends-for-electric-vehicle-battery-r",
+    "copper-price-crash-signals-industrial-capex-destruction"
   ],
   "pool_stats": {
-    "total_pool_size": 14,
+    "total_pool_size": 12,
     "promoted_count": 0,
-    "watchlist_count": 6,
-    "rolling_count": 8
+    "watchlist_count": 3,
+    "rolling_count": 9
   },
   "meta": {
     "anti_repeat_days": 14,

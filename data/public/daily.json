@@ -1,7 +1,7 @@
 {
   "schema_version": "v1",
-  "run_date": "2026-12-18",
-  "generated_at": "2026-12-18T02:03:42Z",
+  "run_date": "2026-12-19",
+  "generated_at": "2026-12-19T02:00:24Z",
   "counts": {
     "total": 1040,
     "normal": 5,
@@ -30,9 +30,9 @@
     "XLK"
   ],
   "top_bearish_etfs": [
-    "XLV",
-    "XLRE",
-    "XLC"
+    "XLE",
+    "XLC",
+    "XLRE"
   ],
   "ticker_count": 105,
   "signal_count": 1040,
@@ -40,71 +40,71 @@
     "XLK": {
       "etf": "XLK",
       "sector": "Technology",
-      "composite": "8 of 82",
+      "composite": "10 of 89",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 10
+      "bullish_pct": 11
     },
     "XLV": {
       "etf": "XLV",
       "sector": "Healthcare",
-      "composite": "3 of 67",
+      "composite": "5 of 73",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 4
+      "bullish_pct": 7
     },
     "XLF": {
       "etf": "XLF",
       "sector": "Financial Services",
-      "composite": "8 of 88",
+      "composite": "4 of 100",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 9
+      "bullish_pct": 4
     },
     "XLY": {
       "etf": "XLY",
       "sector": "Consumer Cyclical",
-      "composite": "7 of 147",
+      "composite": "11 of 152",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 5
+      "bullish_pct": 7
     },
     "XLI": {
       "etf": "XLI",
       "sector": "Industrials",
-      "composite": "7 of 149",
+      "composite": "13 of 151",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 5
+      "bullish_pct": 9
     },
     "XLC": {
       "etf": "XLC",
       "sector": "Communication Services",
-      "composite": "1 of 61",
+      "composite": "1 of 69",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 2
+      "bullish_pct": 1
     },
     "XLP": {
       "etf": "XLP",
       "sector": "Consumer Defensive",
-      "composite": "16 of 101",
+      "composite": "14 of 110",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 16
+      "bullish_pct": 13
     },
     "XLE": {
       "etf": "XLE",
       "sector": "Energy",
-      "composite": "6 of 80",
+      "composite": "4 of 90",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 8
+      "bullish_pct": 4
     },
     "XLB": {
       "etf": "XLB",
       "sector": "Basic Materials",
-      "composite": "3 of 66",
+      "composite": "4 of 73",
       "composite_label": "BEARISH",
       "composite_color": "red",
       "bullish_pct": 5
@@ -112,18 +112,18 @@
     "XLRE": {
       "etf": "XLRE",
       "sector": "Real Estate",
-      "composite": "2 of 61",
+      "composite": "1 of 70",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 3
+      "bullish_pct": 1
     },
     "XLU": {
       "etf": "XLU",
       "sector": "Utilities",
-      "composite": "17 of 78",
+      "composite": "19 of 83",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 22
+      "bullish_pct": 23
     }
   },
   "top_live_ytd": [
@@ -139,14 +139,14 @@
       "rebalance_frequency": "monthly_eom",
       "thesis_one_liner": "Algo Biscotti (Unconditional Loyalty) tests whether source data can expose input-cost, demand, or regime pressure before sector ETFs fully react.",
       "thesis_source": "derived",
-      "ytd_pct": 16.74,
+      "ytd_pct": 18.85,
       "days_running": 0,
       "beat_spy": null,
       "spy_pct": null,
       "alpha_pct": null,
       "ret_30d_pct": null,
       "spy_delta_30d_pct": null,
-      "last_snapshot": "2026-12-18",
+      "last_snapshot": "2026-12-19",
       "new_algo_date": null,
       "comparator": null
     },
@@ -162,60 +162,37 @@
       "rebalance_frequency": "monthly_eom",
       "thesis_one_liner": "Algo Biscotti (Unconditional Loyalty) tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
       "thesis_source": "derived",
-      "ytd_pct": 16.37,
-      "days_running": 247,
+      "ytd_pct": 18.48,
+      "days_running": 248,
       "beat_spy": false,
       "spy_pct": NaN,
       "alpha_pct": NaN,
-      "ret_30d_pct": -3.36,
-      "spy_delta_30d_pct": 2.56,
-      "last_snapshot": "2026-12-18",
+      "ret_30d_pct": -1.91,
+      "spy_delta_30d_pct": -0.09,
+      "last_snapshot": "2026-12-19",
       "new_algo_date": null,
       "comparator": null
     },
     {
       "schema_version": "v1",
-      "key": "crazy:high-yield-spread-regime",
-      "algo_type": "crazy",
-      "algo_id": "high-yield-spread-regime",
-      "name": "High Yield Spread Regime",
-      "family": "macro_input_pressure",
-      "status": "live_only",
-      "evidence_class": "live_receipts_only",
-      "rebalance_frequency": "monthly",
-      "thesis_one_liner": "High Yield Spread Regime tests whether macro data can expose input-cost, demand, or regime pressure before sector ETFs fully react.",
+      "key": "normal:baileymol",
+      "algo_type": "normal",
+      "algo_id": "baileymol",
+      "name": "Algo Baileymol (Chaos Monger)",
+      "family": "core_rotation",
+      "status": "failed",
+      "evidence_class": "v1_backtested",
+      "rebalance_frequency": "weekly",
+      "thesis_one_liner": "Algo Baileymol (Chaos Monger) tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
       "thesis_source": "derived",
-      "ytd_pct": 1.28,
-      "days_running": 246,
+      "ytd_pct": 2.18,
+      "days_running": 248,
       "beat_spy": false,
       "spy_pct": NaN,
       "alpha_pct": NaN,
-      "ret_30d_pct": -5.46,
-      "spy_delta_30d_pct": 0.46,
-      "last_snapshot": "2026-12-18",
-      "new_algo_date": null,
-      "comparator": null
-    },
-    {
-      "schema_version": "v1",
-      "key": "crazy:truck-tonnage",
-      "algo_type": "crazy",
-      "algo_id": "truck-tonnage",
-      "name": "Truck Tonnage Index",
-      "family": "freight_logistics",
-      "status": "live_only",
-      "evidence_class": "live_receipts_only",
-      "rebalance_frequency": "monthly",
-      "thesis_one_liner": "Truck Tonnage Index tests whether logistics activity can reveal real-economy demand shifts before they appear in sector ETF momentum.",
-      "thesis_source": "derived",
-      "ytd_pct": 1.11,
-      "days_running": 246,
-      "beat_spy": false,
-      "spy_pct": NaN,
-      "alpha_pct": NaN,
-      "ret_30d_pct": -2.74,
-      "spy_delta_30d_pct": 3.18,
-      "last_snapshot": "2026-12-18",
+      "ret_30d_pct": -0.79,
+      "spy_delta_30d_pct": 1.02,
+      "last_snapshot": "2026-12-19",
       "new_algo_date": null,
       "comparator": null
     },
@@ -231,14 +208,83 @@
       "rebalance_frequency": "monthly_eom",
       "thesis_one_liner": "Faber Momentum Rotation tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
       "thesis_source": "derived",
-      "ytd_pct": 1.05,
+      "ytd_pct": 2.17,
+      "days_running": 248,
+      "beat_spy": false,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
+      "ret_30d_pct": -2.03,
+      "spy_delta_30d_pct": -0.21,
+      "last_snapshot": "2026-12-19",
+      "new_algo_date": null,
+      "comparator": null
+    },
+    {
+      "schema_version": "v1",
+      "key": "crazy:high-yield-spread-regime",
+      "algo_type": "crazy",
+      "algo_id": "high-yield-spread-regime",
+      "name": "High Yield Spread Regime",
+      "family": "macro_input_pressure",
+      "status": "live_only",
+      "evidence_class": "live_receipts_only",
+      "rebalance_frequency": "monthly",
+      "thesis_one_liner": "High Yield Spread Regime tests whether macro data can expose input-cost, demand, or regime pressure before sector ETFs fully react.",
+      "thesis_source": "derived",
+      "ytd_pct": 1.96,
       "days_running": 247,
       "beat_spy": false,
       "spy_pct": NaN,
       "alpha_pct": NaN,
-      "ret_30d_pct": -4.89,
-      "spy_delta_30d_pct": 1.03,
-      "last_snapshot": "2026-12-18",
+      "ret_30d_pct": -4.79,
+      "spy_delta_30d_pct": -2.97,
+      "last_snapshot": "2026-12-19",
+      "new_algo_date": null,
+      "comparator": null
+    },
+    {
+      "schema_version": "v1",
+      "key": "crazy:truck-tonnage",
+      "algo_type": "crazy",
+      "algo_id": "truck-tonnage",
+      "name": "Truck Tonnage Index",
+      "family": "freight_logistics",
+      "status": "live_only",
+      "evidence_class": "live_receipts_only",
+      "rebalance_frequency": "monthly",
+      "thesis_one_liner": "Truck Tonnage Index tests whether logistics activity can reveal real-economy demand shifts before they appear in sector ETF momentum.",
+      "thesis_source": "derived",
+      "ytd_pct": 1.81,
+      "days_running": 247,
+      "beat_spy": false,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
+      "ret_30d_pct": -2.03,
+      "spy_delta_30d_pct": -0.21,
+      "last_snapshot": "2026-12-19",
+      "new_algo_date": null,
+      "comparator": null
+    },
+    {
+      "schema_version": "v1",
+      "key": "normal:dmsr",
+      "algo_type": "normal",
+      "algo_id": "dmsr",
+      "name": "Antonacci Dual Momentum Sector Rotation",
+      "family": "core_rotation",
+      "status": "live_only",
+      "evidence_class": "live_receipts_only",
+      "rebalance_frequency": "monthly_eom",
+      "thesis_one_liner": "Antonacci Dual Momentum Sector Rotation tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
+      "thesis_source": "derived",
+      "ytd_pct": 1.57,
+      "days_running": 248,
+      "beat_spy": false,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
+      "ret_30d_pct": -1.37,
+      "spy_delta_30d_pct": 0.45,
+      "last_snapshot": "2026-12-19",
       "new_algo_date": null,
       "comparator": null
     },
@@ -254,14 +300,37 @@
       "rebalance_frequency": "weekly",
       "thesis_one_liner": "Insiders at publicly traded companies often buy or sell their company's stock before major announcements.",
       "thesis_source": "spec",
-      "ytd_pct": 0.58,
-      "days_running": 246,
+      "ytd_pct": 0.75,
+      "days_running": 247,
       "beat_spy": false,
       "spy_pct": NaN,
       "alpha_pct": NaN,
-      "ret_30d_pct": -2.09,
-      "spy_delta_30d_pct": 3.83,
-      "last_snapshot": "2026-12-18",
+      "ret_30d_pct": -1.77,
+      "spy_delta_30d_pct": 0.05,
+      "last_snapshot": "2026-12-19",
+      "new_algo_date": null,
+      "comparator": null
+    },
+    {
+      "schema_version": "v1",
+      "key": "crazy:housing-permit-velocity",
+      "algo_type": "crazy",
+      "algo_id": "housing-permit-velocity",
+      "name": "Housing Permit Velocity",
+      "family": "macro_input_pressure",
+      "status": "live_only",
+      "evidence_class": "live_receipts_only",
+      "rebalance_frequency": "monthly",
+      "thesis_one_liner": "Housing Permit Velocity tests whether source data can expose input-cost, demand, or regime pressure before sector ETFs fully react.",
+      "thesis_source": "derived",
+      "ytd_pct": 0.51,
+      "days_running": 247,
+      "beat_spy": false,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
+      "ret_30d_pct": -3.33,
+      "spy_delta_30d_pct": -1.52,
+      "last_snapshot": "2026-12-19",
       "new_algo_date": null,
       "comparator": null
     },
@@ -278,219 +347,105 @@
       "thesis_one_liner": "Spike in hiring freeze news signals impending tech sector slowdown and spending cutbacks.",
       "thesis_source": "spec",
       "ytd_pct": 0.17,
-      "days_running": 139,
+      "days_running": 140,
       "beat_spy": false,
       "spy_pct": NaN,
       "alpha_pct": NaN,
       "ret_30d_pct": 0.26,
-      "spy_delta_30d_pct": 6.18,
-      "last_snapshot": "2026-12-18",
+      "spy_delta_30d_pct": 2.08,
+      "last_snapshot": "2026-12-19",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLK",
         "signals": {
           "momentum_5d": {
-            "direction": "DOWN",
-            "confidence": 0.538,
-            "return_pct": -2.692
-          },
-          "momentum_20d": {
-            "direction": "DOWN",
-            "confidence": 0.823,
-            "return_pct": -4.116
-          }
-        },
-        "summary": "mixed"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "key": "crazy:weekly-spike-in-freight-logistics-rss-counts-for-last-mile-d",
-      "algo_type": "crazy",
-      "algo_id": "weekly-spike-in-freight-logistics-rss-counts-for-last-mile-d",
-      "name": "Weekly Spike In Freight Logistics Rss Counts For Last-mile Delivery Delays Signals Industrial Sector Slowdown",
-      "family": "freight_logistics",
-      "status": "live_only",
-      "evidence_class": "live_receipts_only",
-      "rebalance_frequency": "weekly",
-      "thesis_one_liner": "Increased news coverage of last-mile delivery delays indicates supply chain bottlenecks affecting industrial production.",
-      "thesis_source": "spec",
-      "ytd_pct": 0.12,
-      "days_running": 171,
-      "beat_spy": false,
-      "spy_pct": NaN,
-      "alpha_pct": NaN,
-      "ret_30d_pct": 0.12,
-      "spy_delta_30d_pct": 6.04,
-      "last_snapshot": "2026-12-18",
-      "new_algo_date": null,
-      "comparator": {
-        "primary_etf": "XLI",
-        "signals": {
-          "momentum_5d": {
-            "direction": "DOWN",
+            "direction": "UP",
             "confidence": 1.0,
-            "return_pct": -5.018
+            "return_pct": 7.315
           },
           "momentum_20d": {
-            "direction": "DOWN",
-            "confidence": 0.562,
-            "return_pct": -2.81
+            "direction": "UP",
+            "confidence": 0.204,
+            "return_pct": 1.019
           }
         },
-        "summary": "mixed"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "key": "crazy:copper-price-crash-signals-industrial-capex-destruction",
-      "algo_type": "crazy",
-      "algo_id": "copper-price-crash-signals-industrial-capex-destruction",
-      "name": "Copper Price Crash Signals Industrial Capex Destruction",
-      "family": "macro_input_pressure",
-      "status": "failed",
-      "evidence_class": "v1_backtested",
-      "rebalance_frequency": "daily",
-      "thesis_one_liner": "Sharp copper price declines (>4% in 2 days) signal weakening global manufacturing demand and industrial capex pullback expectations, often preceding industrial sector underperformance.",
-      "thesis_source": "spec",
-      "ytd_pct": 0.09,
-      "days_running": 150,
-      "beat_spy": false,
-      "spy_pct": NaN,
-      "alpha_pct": NaN,
-      "ret_30d_pct": 0.11,
-      "spy_delta_30d_pct": 6.03,
-      "last_snapshot": "2026-12-18",
-      "new_algo_date": null,
-      "comparator": {
-        "primary_etf": "XLI",
-        "signals": {
-          "momentum_5d": {
-            "direction": "DOWN",
-            "confidence": 1.0,
-            "return_pct": -5.018
-          },
-          "momentum_20d": {
-            "direction": "DOWN",
-            "confidence": 0.562,
-            "return_pct": -2.81
-          }
-        },
-        "summary": "mixed"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "key": "crazy:google-trends-surge-in-used-car-price-searches",
-      "algo_type": "crazy",
-      "algo_id": "google-trends-surge-in-used-car-price-searches",
-      "name": "Google Trends Surge In Used Car Price Searches",
-      "family": "consumer_stress",
-      "status": "live_only",
-      "evidence_class": "live_receipts_only",
-      "rebalance_frequency": "weekly",
-      "thesis_one_liner": "Spike in searches for used car pricing signals consumer anxiety about vehicle affordability and resale values, often preceding used car market weakness.",
-      "thesis_source": "spec",
-      "ytd_pct": 0.08,
-      "days_running": 226,
-      "beat_spy": false,
-      "spy_pct": NaN,
-      "alpha_pct": NaN,
-      "ret_30d_pct": -0.03,
-      "spy_delta_30d_pct": 5.89,
-      "last_snapshot": "2026-12-18",
-      "new_algo_date": null,
-      "comparator": {
-        "primary_etf": "XLY",
-        "signals": {
-          "momentum_5d": {
-            "direction": "DOWN",
-            "confidence": 0.579,
-            "return_pct": -2.896
-          },
-          "momentum_20d": {
-            "direction": "DOWN",
-            "confidence": 0.644,
-            "return_pct": -3.219
-          }
-        },
-        "summary": "mixed"
+        "summary": "both_up"
       }
     }
   ],
   "rolling_30d": {
-    "as_of": "2026-12-18T02:03:40.350970",
-    "spy_ret_30d_pct": -5.92,
+    "as_of": "2026-12-19T02:00:21.187240",
+    "spy_ret_30d_pct": -1.82,
     "leaders": [
       {
-        "algo_id": "nrwise",
-        "name": "NRWise Acceleration",
+        "algo_id": "simple_monthly",
+        "name": "Quantified Simple Monthly Rotation",
         "algo_type": "normal",
-        "ret_30d_pct": 0.56,
-        "vs_spy_30d_pct": 6.48
+        "ret_30d_pct": 1.02,
+        "vs_spy_30d_pct": 2.84
       },
       {
         "algo_id": "daily-jump-in-rss-news-counts-mentioning-corporate-hiring-fr",
         "name": "Daily Jump In Rss News Counts Mentioning Corporate Hiring Freeze Signals Tech Sector Pullback",
         "algo_type": "crazy",
         "ret_30d_pct": 0.26,
-        "vs_spy_30d_pct": 6.18
+        "vs_spy_30d_pct": 2.08
+      },
+      {
+        "algo_id": "weekly-surge-in-attention-sentiment-rss-news-counts-for-semi",
+        "name": "Weekly Surge In Attention Sentiment Rss News Counts For Semiconductor Export Restrictions",
+        "algo_type": "crazy",
+        "ret_30d_pct": 0.19,
+        "vs_spy_30d_pct": 2.0
+      },
+      {
+        "algo_id": "oil-refinery-outage-news-volume-surge-signals-energy-sector-",
+        "name": "Oil Refinery Outage News Volume Surge Signals Energy Sector Supply Constraint Trade",
+        "algo_type": "crazy",
+        "ret_30d_pct": 0.14,
+        "vs_spy_30d_pct": 1.96
       },
       {
         "algo_id": "weekly-spike-in-freight-logistics-rss-counts-for-last-mile-d",
         "name": "Weekly Spike In Freight Logistics Rss Counts For Last-mile Delivery Delays Signals Industrial Sector Slowdown",
         "algo_type": "crazy",
         "ret_30d_pct": 0.12,
-        "vs_spy_30d_pct": 6.04
+        "vs_spy_30d_pct": 1.93
       },
       {
         "algo_id": "daily-spike-in-rss-news-feed-for-semiconductor-chip-shortage",
         "name": "Daily Spike In Rss News Feed For Semiconductor Chip Shortage Signals Tech Sector Volatility",
         "algo_type": "crazy",
         "ret_30d_pct": 0.11,
-        "vs_spy_30d_pct": 6.03
+        "vs_spy_30d_pct": 1.92
       },
       {
         "algo_id": "travel-booking-momentum-divergence",
         "name": "Travel Booking Momentum Divergence",
         "algo_type": "crazy",
         "ret_30d_pct": 0.11,
-        "vs_spy_30d_pct": 6.03
+        "vs_spy_30d_pct": 1.92
       },
       {
         "algo_id": "copper-price-crash-signals-industrial-capex-destruction",
         "name": "Copper Price Crash Signals Industrial Capex Destruction",
         "algo_type": "crazy",
         "ret_30d_pct": 0.11,
-        "vs_spy_30d_pct": 6.03
+        "vs_spy_30d_pct": 1.92
       },
       {
         "algo_id": "weekly-spike-in-rss-news-counts-on-port-labor-strikes-signal",
         "name": "Weekly Spike In Rss News Counts On Port Labor Strikes Signals Freight Logistics Disruption",
         "algo_type": "crazy",
-        "ret_30d_pct": 0.09,
-        "vs_spy_30d_pct": 6.01
+        "ret_30d_pct": 0.11,
+        "vs_spy_30d_pct": 1.92
       },
       {
-        "algo_id": "weekly-surge-in-rss-news-counts-for-corporate-data-center-ou",
-        "name": "Weekly Surge In Rss News Counts For Corporate Data Center Outages Signals Tech Sector Volatility",
-        "algo_type": "crazy",
-        "ret_30d_pct": 0.07,
-        "vs_spy_30d_pct": 5.99
-      },
-      {
-        "algo_id": "daily-surge-in-rss-news-counts-for-new-labor-union-formation",
-        "name": "Daily Surge In Rss News Counts For New Labor Union Formations Signals Labor Market Pressure On Industrial Sector",
-        "algo_type": "crazy",
-        "ret_30d_pct": 0.07,
-        "vs_spy_30d_pct": 5.98
-      },
-      {
-        "algo_id": "oil-refinery-outage-news-volume-surge-signals-energy-sector-",
-        "name": "Oil Refinery Outage News Volume Surge Signals Energy Sector Supply Constraint Trade",
-        "algo_type": "crazy",
-        "ret_30d_pct": 0.06,
-        "vs_spy_30d_pct": 5.98
+        "algo_id": "nrwise",
+        "name": "NRWise Acceleration",
+        "algo_type": "normal",
+        "ret_30d_pct": 0.1,
+        "vs_spy_30d_pct": 1.91
       }
     ]
   }

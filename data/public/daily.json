@@ -1,7 +1,7 @@
 {
   "schema_version": "v1",
-  "run_date": "2026-12-22",
-  "generated_at": "2026-12-22T03:47:29Z",
+  "run_date": "2026-12-23",
+  "generated_at": "2026-12-23T03:10:17Z",
   "counts": {
     "total": 1040,
     "normal": 5,
@@ -26,13 +26,13 @@
   "new_algos_today": [],
   "top_bullish_etfs": [
     "XLU",
-    "XLY",
-    "XLK"
+    "XLK",
+    "XLP"
   ],
   "top_bearish_etfs": [
+    "XLC",
     "XLE",
-    "XLRE",
-    "XLC"
+    "XLRE"
   ],
   "ticker_count": 105,
   "signal_count": 1040,
@@ -40,15 +40,15 @@
     "XLK": {
       "etf": "XLK",
       "sector": "Technology",
-      "composite": "11 of 96",
+      "composite": "11 of 80",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 11
+      "bullish_pct": 14
     },
     "XLV": {
       "etf": "XLV",
       "sector": "Healthcare",
-      "composite": "6 of 78",
+      "composite": "5 of 64",
       "composite_label": "BEARISH",
       "composite_color": "red",
       "bullish_pct": 8
@@ -56,55 +56,55 @@
     "XLF": {
       "etf": "XLF",
       "sector": "Financial Services",
-      "composite": "7 of 103",
+      "composite": "4 of 91",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 7
+      "bullish_pct": 4
     },
     "XLY": {
       "etf": "XLY",
       "sector": "Consumer Cyclical",
-      "composite": "19 of 152",
-      "composite_label": "BEARISH",
-      "composite_color": "red",
-      "bullish_pct": 12
-    },
-    "XLI": {
-      "etf": "XLI",
-      "sector": "Industrials",
-      "composite": "12 of 158",
+      "composite": "12 of 143",
       "composite_label": "BEARISH",
       "composite_color": "red",
       "bullish_pct": 8
     },
+    "XLI": {
+      "etf": "XLI",
+      "sector": "Industrials",
+      "composite": "9 of 146",
+      "composite_label": "BEARISH",
+      "composite_color": "red",
+      "bullish_pct": 6
+    },
     "XLC": {
       "etf": "XLC",
       "sector": "Communication Services",
-      "composite": "1 of 75",
-      "composite_label": "BEARISH",
-      "composite_color": "red",
-      "bullish_pct": 1
-    },
-    "XLP": {
-      "etf": "XLP",
-      "sector": "Consumer Defensive",
-      "composite": "12 of 116",
-      "composite_label": "BEARISH",
-      "composite_color": "red",
-      "bullish_pct": 10
-    },
-    "XLE": {
-      "etf": "XLE",
-      "sector": "Energy",
-      "composite": "3 of 97",
+      "composite": "2 of 59",
       "composite_label": "BEARISH",
       "composite_color": "red",
       "bullish_pct": 3
     },
+    "XLP": {
+      "etf": "XLP",
+      "sector": "Consumer Defensive",
+      "composite": "14 of 100",
+      "composite_label": "BEARISH",
+      "composite_color": "red",
+      "bullish_pct": 14
+    },
+    "XLE": {
+      "etf": "XLE",
+      "sector": "Energy",
+      "composite": "2 of 83",
+      "composite_label": "BEARISH",
+      "composite_color": "red",
+      "bullish_pct": 2
+    },
     "XLB": {
       "etf": "XLB",
       "sector": "Basic Materials",
-      "composite": "4 of 79",
+      "composite": "3 of 65",
       "composite_label": "BEARISH",
       "composite_color": "red",
       "bullish_pct": 5
@@ -112,18 +112,18 @@
     "XLRE": {
       "etf": "XLRE",
       "sector": "Real Estate",
-      "composite": "2 of 75",
+      "composite": "1 of 61",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 3
+      "bullish_pct": 2
     },
     "XLU": {
       "etf": "XLU",
       "sector": "Utilities",
-      "composite": "15 of 91",
+      "composite": "14 of 78",
       "composite_label": "BEARISH",
       "composite_color": "red",
-      "bullish_pct": 16
+      "bullish_pct": 18
     }
   },
   "top_live_ytd": [
@@ -146,7 +146,7 @@
       "alpha_pct": null,
       "ret_30d_pct": null,
       "spy_delta_30d_pct": null,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": null
     },
@@ -163,13 +163,13 @@
       "thesis_one_liner": "Algo Biscotti (Unconditional Loyalty) tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
       "thesis_source": "derived",
       "ytd_pct": 18.81,
-      "days_running": 249,
-      "beat_spy": true,
-      "spy_pct": 8.26,
-      "alpha_pct": 10.55,
+      "days_running": 250,
+      "beat_spy": false,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
       "ret_30d_pct": -1.11,
       "spy_delta_30d_pct": -2.71,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": null
     },
@@ -186,13 +186,13 @@
       "thesis_one_liner": "Algo Baileymol (Chaos Monger) tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
       "thesis_source": "derived",
       "ytd_pct": 3.44,
-      "days_running": 249,
+      "days_running": 250,
       "beat_spy": false,
-      "spy_pct": 8.26,
-      "alpha_pct": -4.82,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
       "ret_30d_pct": 1.37,
       "spy_delta_30d_pct": -0.23,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": null
     },
@@ -209,13 +209,13 @@
       "thesis_one_liner": "Faber Momentum Rotation tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
       "thesis_source": "derived",
       "ytd_pct": 3.26,
-      "days_running": 249,
+      "days_running": 250,
       "beat_spy": false,
-      "spy_pct": 8.26,
-      "alpha_pct": -5.0,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
       "ret_30d_pct": 0.1,
       "spy_delta_30d_pct": -1.5,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": null
     },
@@ -232,13 +232,13 @@
       "thesis_one_liner": "Antonacci Dual Momentum Sector Rotation tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
       "thesis_source": "derived",
       "ytd_pct": 2.84,
-      "days_running": 249,
+      "days_running": 250,
       "beat_spy": false,
-      "spy_pct": 8.26,
-      "alpha_pct": -5.42,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
       "ret_30d_pct": 0.91,
       "spy_delta_30d_pct": -0.69,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": null
     },
@@ -255,13 +255,13 @@
       "thesis_one_liner": "High Yield Spread Regime tests whether macro data can expose input-cost, demand, or regime pressure before sector ETFs fully react.",
       "thesis_source": "derived",
       "ytd_pct": 1.7,
-      "days_running": 248,
+      "days_running": 249,
       "beat_spy": false,
-      "spy_pct": 8.26,
-      "alpha_pct": -6.56,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
       "ret_30d_pct": -4.53,
       "spy_delta_30d_pct": -6.13,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": null
     },
@@ -278,13 +278,13 @@
       "thesis_one_liner": "Truck Tonnage Index tests whether logistics activity can reveal real-economy demand shifts before they appear in sector ETF momentum.",
       "thesis_source": "derived",
       "ytd_pct": 1.53,
-      "days_running": 248,
+      "days_running": 249,
       "beat_spy": false,
-      "spy_pct": 8.26,
-      "alpha_pct": -6.73,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
       "ret_30d_pct": -1.78,
       "spy_delta_30d_pct": -3.38,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": null
     },
@@ -301,13 +301,13 @@
       "thesis_one_liner": "Insiders at publicly traded companies often buy or sell their company's stock before major announcements.",
       "thesis_source": "spec",
       "ytd_pct": 0.31,
-      "days_running": 248,
+      "days_running": 249,
       "beat_spy": false,
-      "spy_pct": 8.26,
-      "alpha_pct": -7.95,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
       "ret_30d_pct": -1.75,
       "spy_delta_30d_pct": -3.36,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": null
     },
@@ -324,13 +324,13 @@
       "thesis_one_liner": "Housing Permit Velocity tests whether source data can expose input-cost, demand, or regime pressure before sector ETFs fully react.",
       "thesis_source": "derived",
       "ytd_pct": 0.25,
-      "days_running": 248,
+      "days_running": 249,
       "beat_spy": false,
-      "spy_pct": 8.26,
-      "alpha_pct": -8.01,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
       "ret_30d_pct": -3.07,
       "spy_delta_30d_pct": -4.68,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": null
     },
@@ -347,13 +347,13 @@
       "thesis_one_liner": "Spike in hiring freeze news signals impending tech sector slowdown and spending cutbacks.",
       "thesis_source": "spec",
       "ytd_pct": 0.17,
-      "days_running": 141,
+      "days_running": 142,
       "beat_spy": false,
-      "spy_pct": 8.26,
-      "alpha_pct": -8.09,
+      "spy_pct": NaN,
+      "alpha_pct": NaN,
       "ret_30d_pct": -0.0,
       "spy_delta_30d_pct": -1.61,
-      "last_snapshot": "2026-12-22",
+      "last_snapshot": "2026-12-23",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLK",
@@ -374,7 +374,7 @@
     }
   ],
   "rolling_30d": {
-    "as_of": "2026-12-22T03:47:27.164823",
+    "as_of": "2026-12-23T03:10:15.399046",
     "spy_ret_30d_pct": 1.6,
     "leaders": [
       {
@@ -441,11 +441,11 @@
         "vs_spy_30d_pct": -1.46
       },
       {
-        "algo_id": "daily-spike-in-rss-news-feed-for-semiconductor-chip-shortage",
-        "name": "Daily Spike In Rss News Feed For Semiconductor Chip Shortage Signals Tech Sector Volatility",
+        "algo_id": "daily-jump-in-rss-news-counts-for-labor-union-strikes-in-tra",
+        "name": "Daily Jump In Rss News Counts For Labor Union Strikes In Transportation Sector",
         "algo_type": "crazy",
-        "ret_30d_pct": 0.11,
-        "vs_spy_30d_pct": -1.49
+        "ret_30d_pct": 0.1,
+        "vs_spy_30d_pct": -1.5
       }
     ]
   }

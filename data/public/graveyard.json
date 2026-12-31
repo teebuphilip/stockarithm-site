@@ -1,6 +1,6 @@
 {
   "schema_version": "v1",
-  "generated_at": "2026-12-30T03:18:52Z",
+  "generated_at": "2026-12-31T03:19:30Z",
   "algos": [
     {
       "schema_version": "v1",
@@ -14,14 +14,14 @@
       "rebalance_frequency": "weekly",
       "thesis_one_liner": "Algo Baileymol (Chaos Monger) tests whether systematic price rotation can capture persistent sector momentum better than passive market exposure.",
       "thesis_source": "derived",
-      "ytd_pct": 3.26,
-      "days_running": 255,
+      "ytd_pct": 2.83,
+      "days_running": 256,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -5.71,
-      "ret_30d_pct": 0.31,
-      "spy_delta_30d_pct": -0.48,
-      "last_snapshot": "2026-12-30",
+      "spy_pct": 7.98,
+      "alpha_pct": -5.15,
+      "ret_30d_pct": -0.11,
+      "spy_delta_30d_pct": 0.02,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": null
     },
@@ -38,29 +38,29 @@
       "thesis_one_liner": "Sharp copper price declines (>4% in 2 days) signal weakening global manufacturing demand and industrial capex pullback expectations, often preceding industrial sector underperformance.",
       "thesis_source": "spec",
       "ytd_pct": 0.09,
-      "days_running": 158,
+      "days_running": 159,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.88,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.89,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLI",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.285,
-            "return_pct": 1.427
+            "confidence": 0.174,
+            "return_pct": 0.871
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.328,
-            "return_pct": 1.64
+            "direction": "DOWN",
+            "confidence": 0.185,
+            "return_pct": -0.927
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -76,29 +76,29 @@
       "thesis_one_liner": "When technology sector (XLK) falls sharply and utilities (XLU) simultaneously outperform over a 3-day window, it signals panic-driven rotation into defensive yields and lowest-volatility names.",
       "thesis_source": "spec",
       "ytd_pct": -0.03,
-      "days_running": 151,
+      "days_running": 152,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.0,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.01,
       "ret_30d_pct": -0.03,
-      "spy_delta_30d_pct": -0.82,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.09,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLU",
         "signals": {
           "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.35,
-            "return_pct": 1.751
+            "direction": "DOWN",
+            "confidence": 0.042,
+            "return_pct": -0.209
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.178,
-            "return_pct": 0.891
+            "direction": "DOWN",
+            "confidence": 0.245,
+            "return_pct": -1.223
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -114,64 +114,26 @@
       "thesis_one_liner": "When CRB rallies >3% weekly while broad equity index stays flat, it signals input cost pressure.",
       "thesis_source": "spec",
       "ytd_pct": -0.03,
-      "days_running": 176,
+      "days_running": 177,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.0,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.01,
       "ret_30d_pct": -0.02,
-      "spy_delta_30d_pct": -0.81,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.11,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLI",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.285,
-            "return_pct": 1.427
-          },
-          "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.328,
-            "return_pct": 1.64
-          }
-        },
-        "summary": "both_up"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "key": "crazy:daily-spike-in-google-trends-for-emergency-plumber-near-me-s",
-      "algo_type": "crazy",
-      "algo_id": "daily-spike-in-google-trends-for-emergency-plumber-near-me-s",
-      "name": "Daily Spike In Google Trends For Emergency Plumber Near Me Signals Consumer Stress Lifting Home Repair Demand",
-      "family": "consumer_stress",
-      "status": "parked",
-      "evidence_class": "pending_seed",
-      "rebalance_frequency": "daily",
-      "thesis_one_liner": "Spikes in urgent plumbing searches reveal consumer stress and rising demand for home repair services.",
-      "thesis_source": "spec",
-      "ytd_pct": -0.1,
-      "days_running": 217,
-      "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.06,
-      "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
-      "new_algo_date": null,
-      "comparator": {
-        "primary_etf": "XLY",
-        "signals": {
-          "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.15,
-            "return_pct": 0.749
+            "confidence": 0.174,
+            "return_pct": 0.871
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.265,
-            "return_pct": -1.326
+            "confidence": 0.185,
+            "return_pct": -0.927
           }
         },
         "summary": "mixed"
@@ -190,26 +152,64 @@
       "thesis_one_liner": "A spike in downgrade news signals rising credit risk perception and possible sector rotation to defensive assets.",
       "thesis_source": "spec",
       "ytd_pct": -0.1,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.07,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.08,
       "ret_30d_pct": -0.01,
-      "spy_delta_30d_pct": -0.79,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.12,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLF",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.371,
-            "return_pct": 1.856
+            "confidence": 0.065,
+            "return_pct": 0.326
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.24,
-            "return_pct": -1.199
+            "confidence": 0.42,
+            "return_pct": -2.101
+          }
+        },
+        "summary": "mixed"
+      }
+    },
+    {
+      "schema_version": "v1",
+      "key": "crazy:daily-spike-in-google-trends-for-emergency-plumber-near-me-s",
+      "algo_type": "crazy",
+      "algo_id": "daily-spike-in-google-trends-for-emergency-plumber-near-me-s",
+      "name": "Daily Spike In Google Trends For Emergency Plumber Near Me Signals Consumer Stress Lifting Home Repair Demand",
+      "family": "consumer_stress",
+      "status": "parked",
+      "evidence_class": "pending_seed",
+      "rebalance_frequency": "daily",
+      "thesis_one_liner": "Spikes in urgent plumbing searches reveal consumer stress and rising demand for home repair services.",
+      "thesis_source": "spec",
+      "ytd_pct": -0.1,
+      "days_running": 218,
+      "beat_spy": false,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.08,
+      "ret_30d_pct": 0.0,
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
+      "new_algo_date": null,
+      "comparator": {
+        "primary_etf": "XLY",
+        "signals": {
+          "momentum_5d": {
+            "direction": "DOWN",
+            "confidence": 0.068,
+            "return_pct": -0.339
+          },
+          "momentum_20d": {
+            "direction": "DOWN",
+            "confidence": 0.57,
+            "return_pct": -2.848
           }
         },
         "summary": "mixed"
@@ -228,26 +228,26 @@
       "thesis_one_liner": "When XLK underperforms XLV by >4% over 5 consecutive trading days, it often signals fear-driven rotation into defensive healthcare; subsequent mean reversion favors tech outperformance.",
       "thesis_source": "spec",
       "ytd_pct": -0.21,
-      "days_running": 233,
+      "days_running": 234,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.18,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.19,
       "ret_30d_pct": -0.03,
-      "spy_delta_30d_pct": -0.81,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.1,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLK",
         "signals": {
           "momentum_5d": {
-            "direction": "DOWN",
-            "confidence": 0.272,
-            "return_pct": -1.358
+            "direction": "UP",
+            "confidence": 0.062,
+            "return_pct": 0.31
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.581,
-            "return_pct": 2.906
+            "direction": "DOWN",
+            "confidence": 0.005,
+            "return_pct": -0.023
           }
         },
         "summary": "mixed"
@@ -266,26 +266,26 @@
       "thesis_one_liner": "Semiconductors often experience large daily price jumps, which can signal speculative froth and increased risk of a pullback.",
       "thesis_source": "spec",
       "ytd_pct": -0.23,
-      "days_running": 248,
+      "days_running": 249,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.2,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.21,
       "ret_30d_pct": -0.03,
-      "spy_delta_30d_pct": -0.81,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.1,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLK",
         "signals": {
           "momentum_5d": {
-            "direction": "DOWN",
-            "confidence": 0.272,
-            "return_pct": -1.358
+            "direction": "UP",
+            "confidence": 0.062,
+            "return_pct": 0.31
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.581,
-            "return_pct": 2.906
+            "direction": "DOWN",
+            "confidence": 0.005,
+            "return_pct": -0.023
           }
         },
         "summary": "mixed"
@@ -304,26 +304,26 @@
       "thesis_one_liner": "When VIX drops 3+ points in a single day while the financial sector (XLF) simultaneously gaps down, it signals a washout in financial stocks despite falling macro volatility\u2014often creating a mean-reversion bounce within days.",
       "thesis_source": "spec",
       "ytd_pct": -0.37,
-      "days_running": 235,
+      "days_running": 236,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.34,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.35,
       "ret_30d_pct": -0.05,
-      "spy_delta_30d_pct": -0.83,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.08,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLF",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.371,
-            "return_pct": 1.856
+            "confidence": 0.065,
+            "return_pct": 0.326
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.24,
-            "return_pct": -1.199
+            "confidence": 0.42,
+            "return_pct": -2.101
           }
         },
         "summary": "mixed"
@@ -342,26 +342,102 @@
       "thesis_one_liner": "VIX spikes >25 while XLF underperforms SPY by >2%, then reverses sharply as Fed rate-cut expectations emerge, driving financials outperformance.",
       "thesis_source": "spec",
       "ytd_pct": -0.37,
-      "days_running": 240,
+      "days_running": 241,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.34,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.35,
       "ret_30d_pct": -0.05,
-      "spy_delta_30d_pct": -0.83,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.08,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLF",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.371,
-            "return_pct": 1.856
+            "confidence": 0.065,
+            "return_pct": 0.326
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.24,
-            "return_pct": -1.199
+            "confidence": 0.42,
+            "return_pct": -2.101
+          }
+        },
+        "summary": "mixed"
+      }
+    },
+    {
+      "schema_version": "v1",
+      "key": "crazy:oil-price-crash-below-50-day-ma-signals-energy-sector-mean-r",
+      "algo_type": "crazy",
+      "algo_id": "oil-price-crash-below-50-day-ma-signals-energy-sector-mean-r",
+      "name": "Oil Price Crash Below 50-day Ma Signals Energy Sector Mean Reversion Bounce",
+      "family": "macro_input_pressure",
+      "status": "failed",
+      "evidence_class": "v1_backtested",
+      "rebalance_frequency": "daily",
+      "thesis_one_liner": "Daily WTI crude closes >5% below its 50-day moving average in a single session, triggering oversold mean-reversion signals in energy stocks.",
+      "thesis_source": "spec",
+      "ytd_pct": -0.42,
+      "days_running": 147,
+      "beat_spy": false,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.4,
+      "ret_30d_pct": -0.25,
+      "spy_delta_30d_pct": -0.12,
+      "last_snapshot": "2026-12-31",
+      "new_algo_date": null,
+      "comparator": {
+        "primary_etf": "XLE",
+        "signals": {
+          "momentum_5d": {
+            "direction": "UP",
+            "confidence": 0.397,
+            "return_pct": 1.985
+          },
+          "momentum_20d": {
+            "direction": "DOWN",
+            "confidence": 0.001,
+            "return_pct": -0.003
+          }
+        },
+        "summary": "mixed"
+      }
+    },
+    {
+      "schema_version": "v1",
+      "key": "crazy:weekly-jump-in-rss-news-counts-for-coal-shortage-signals-inp",
+      "algo_type": "crazy",
+      "algo_id": "weekly-jump-in-rss-news-counts-for-coal-shortage-signals-inp",
+      "name": "Weekly Jump In Rss News Counts For Coal Shortage Signals Input Cost Pressure In Materials",
+      "family": "macro_input_pressure",
+      "status": "parked",
+      "evidence_class": "pending_seed",
+      "rebalance_frequency": "weekly",
+      "thesis_one_liner": "Rising news volume on coal shortages signals rising commodity input costs for materials companies.",
+      "thesis_source": "spec",
+      "ytd_pct": -0.46,
+      "days_running": 218,
+      "beat_spy": false,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.44,
+      "ret_30d_pct": 0.0,
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
+      "new_algo_date": null,
+      "comparator": {
+        "primary_etf": "XLB",
+        "signals": {
+          "momentum_5d": {
+            "direction": "UP",
+            "confidence": 0.098,
+            "return_pct": 0.491
+          },
+          "momentum_20d": {
+            "direction": "DOWN",
+            "confidence": 0.837,
+            "return_pct": -4.186
           }
         },
         "summary": "mixed"
@@ -379,103 +455,27 @@
       "rebalance_frequency": "daily",
       "thesis_one_liner": "When crude oil closes down 3+ days straight but bounces 2%+ on the 4th day and XLE lags, mean reversion pressure builds; XLE outperforms over next 5 days.",
       "thesis_source": "spec",
-      "ytd_pct": -0.41,
-      "days_running": 237,
-      "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.38,
-      "ret_30d_pct": -0.13,
-      "spy_delta_30d_pct": -0.91,
-      "last_snapshot": "2026-12-30",
-      "new_algo_date": null,
-      "comparator": {
-        "primary_etf": "XLE",
-        "signals": {
-          "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.846,
-            "return_pct": 4.228
-          },
-          "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.421,
-            "return_pct": 2.107
-          }
-        },
-        "summary": "both_up"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "key": "crazy:oil-price-crash-below-50-day-ma-signals-energy-sector-mean-r",
-      "algo_type": "crazy",
-      "algo_id": "oil-price-crash-below-50-day-ma-signals-energy-sector-mean-r",
-      "name": "Oil Price Crash Below 50-day Ma Signals Energy Sector Mean Reversion Bounce",
-      "family": "macro_input_pressure",
-      "status": "failed",
-      "evidence_class": "v1_backtested",
-      "rebalance_frequency": "daily",
-      "thesis_one_liner": "Daily WTI crude closes >5% below its 50-day moving average in a single session, triggering oversold mean-reversion signals in energy stocks.",
-      "thesis_source": "spec",
-      "ytd_pct": -0.42,
-      "days_running": 146,
-      "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.39,
-      "ret_30d_pct": -0.25,
-      "spy_delta_30d_pct": -1.04,
-      "last_snapshot": "2026-12-30",
-      "new_algo_date": null,
-      "comparator": {
-        "primary_etf": "XLE",
-        "signals": {
-          "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.846,
-            "return_pct": 4.228
-          },
-          "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.421,
-            "return_pct": 2.107
-          }
-        },
-        "summary": "both_up"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "key": "crazy:weekly-jump-in-rss-news-counts-for-coal-shortage-signals-inp",
-      "algo_type": "crazy",
-      "algo_id": "weekly-jump-in-rss-news-counts-for-coal-shortage-signals-inp",
-      "name": "Weekly Jump In Rss News Counts For Coal Shortage Signals Input Cost Pressure In Materials",
-      "family": "macro_input_pressure",
-      "status": "parked",
-      "evidence_class": "pending_seed",
-      "rebalance_frequency": "weekly",
-      "thesis_one_liner": "Rising news volume on coal shortages signals rising commodity input costs for materials companies.",
-      "thesis_source": "spec",
       "ytd_pct": -0.46,
-      "days_running": 217,
+      "days_running": 238,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.43,
-      "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_pct": 7.98,
+      "alpha_pct": -8.44,
+      "ret_30d_pct": -0.17,
+      "spy_delta_30d_pct": -0.05,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
-        "primary_etf": "XLB",
+        "primary_etf": "XLE",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.463,
-            "return_pct": 2.313
+            "confidence": 0.397,
+            "return_pct": 1.985
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.558,
-            "return_pct": -2.792
+            "confidence": 0.001,
+            "return_pct": -0.003
           }
         },
         "summary": "mixed"
@@ -494,29 +494,29 @@
       "thesis_one_liner": "A gap down of more than 1.5% that fills (closes back above previous day's close) within 3 days often leads to short-term rallies.",
       "thesis_source": "spec",
       "ytd_pct": -0.55,
-      "days_running": 248,
+      "days_running": 249,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.51,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.53,
       "ret_30d_pct": -0.1,
-      "spy_delta_30d_pct": -0.89,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.03,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLU",
         "signals": {
           "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.35,
-            "return_pct": 1.751
+            "direction": "DOWN",
+            "confidence": 0.042,
+            "return_pct": -0.209
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.178,
-            "return_pct": 0.891
+            "direction": "DOWN",
+            "confidence": 0.245,
+            "return_pct": -1.223
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -532,29 +532,29 @@
       "thesis_one_liner": "Rising interest in 5G deployment correlates with communication sector ETF strength.",
       "thesis_source": "spec",
       "ytd_pct": -0.57,
-      "days_running": 250,
+      "days_running": 251,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.54,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.55,
       "ret_30d_pct": -0.12,
-      "spy_delta_30d_pct": -0.91,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.01,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLC",
         "signals": {
           "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.137,
-            "return_pct": 0.686
+            "direction": "DOWN",
+            "confidence": 0.298,
+            "return_pct": -1.488
           },
           "momentum_20d": {
             "direction": "UP",
-            "confidence": 1.0,
-            "return_pct": 6.532
+            "confidence": 0.718,
+            "return_pct": 3.591
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -570,26 +570,26 @@
       "thesis_one_liner": "Retail stocks exhibit high volatility and frequent swings in investor sentiment, often leading to sharp drawdowns and bounces.",
       "thesis_source": "spec",
       "ytd_pct": -0.58,
-      "days_running": 250,
+      "days_running": 251,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.54,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.56,
       "ret_30d_pct": -0.02,
-      "spy_delta_30d_pct": -0.8,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.11,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLY",
         "signals": {
           "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.15,
-            "return_pct": 0.749
+            "direction": "DOWN",
+            "confidence": 0.068,
+            "return_pct": -0.339
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.265,
-            "return_pct": -1.326
+            "confidence": 0.57,
+            "return_pct": -2.848
           }
         },
         "summary": "mixed"
@@ -608,64 +608,26 @@
       "thesis_one_liner": "After a weekly drawdown exceeding 5%, XLE often rebounds sharply the following week as energy prices stabilize.",
       "thesis_source": "spec",
       "ytd_pct": -0.6,
-      "days_running": 250,
+      "days_running": 251,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.57,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.58,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLE",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.846,
-            "return_pct": 4.228
-          },
-          "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.421,
-            "return_pct": 2.107
-          }
-        },
-        "summary": "both_up"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "key": "crazy:copper-futures-volatility-spike-signals-industrial-input-pre",
-      "algo_type": "crazy",
-      "algo_id": "copper-futures-volatility-spike-signals-industrial-input-pre",
-      "name": "Copper Futures Volatility Spike Signals Industrial Input Pressure",
-      "family": "macro_input_pressure",
-      "status": "failed",
-      "evidence_class": "v1_backtested",
-      "rebalance_frequency": "daily",
-      "thesis_one_liner": "20-day rolling volatility of copper futures rises >35% above its 60-day baseline, signaling uncertainty in industrial demand or supply chain stress.",
-      "thesis_source": "spec",
-      "ytd_pct": -0.86,
-      "days_running": 180,
-      "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.82,
-      "ret_30d_pct": -0.13,
-      "spy_delta_30d_pct": -0.92,
-      "last_snapshot": "2026-12-30",
-      "new_algo_date": null,
-      "comparator": {
-        "primary_etf": "XLB",
-        "signals": {
-          "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.463,
-            "return_pct": 2.313
+            "confidence": 0.397,
+            "return_pct": 1.985
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.558,
-            "return_pct": -2.792
+            "confidence": 0.001,
+            "return_pct": -0.003
           }
         },
         "summary": "mixed"
@@ -684,29 +646,67 @@
       "thesis_one_liner": "Oil futures curve flips from contango to backwardation, indicating supply concerns and near-term demand pressure from energy-intensive sectors.",
       "thesis_source": "spec",
       "ytd_pct": -0.87,
-      "days_running": 162,
+      "days_running": 163,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -9.84,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.85,
       "ret_30d_pct": -0.18,
-      "spy_delta_30d_pct": -0.97,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": -0.06,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLE",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.846,
-            "return_pct": 4.228
+            "confidence": 0.397,
+            "return_pct": 1.985
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.421,
-            "return_pct": 2.107
+            "direction": "DOWN",
+            "confidence": 0.001,
+            "return_pct": -0.003
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
+      }
+    },
+    {
+      "schema_version": "v1",
+      "key": "crazy:copper-futures-volatility-spike-signals-industrial-input-pre",
+      "algo_type": "crazy",
+      "algo_id": "copper-futures-volatility-spike-signals-industrial-input-pre",
+      "name": "Copper Futures Volatility Spike Signals Industrial Input Pressure",
+      "family": "macro_input_pressure",
+      "status": "failed",
+      "evidence_class": "v1_backtested",
+      "rebalance_frequency": "daily",
+      "thesis_one_liner": "20-day rolling volatility of copper futures rises >35% above its 60-day baseline, signaling uncertainty in industrial demand or supply chain stress.",
+      "thesis_source": "spec",
+      "ytd_pct": -0.95,
+      "days_running": 181,
+      "beat_spy": false,
+      "spy_pct": 7.98,
+      "alpha_pct": -8.93,
+      "ret_30d_pct": -0.23,
+      "spy_delta_30d_pct": -0.1,
+      "last_snapshot": "2026-12-31",
+      "new_algo_date": null,
+      "comparator": {
+        "primary_etf": "XLB",
+        "signals": {
+          "momentum_5d": {
+            "direction": "UP",
+            "confidence": 0.098,
+            "return_pct": 0.491
+          },
+          "momentum_20d": {
+            "direction": "DOWN",
+            "confidence": 0.837,
+            "return_pct": -4.186
+          }
+        },
+        "summary": "mixed"
       }
     },
     {
@@ -722,26 +722,26 @@
       "thesis_one_liner": "News spikes mentioning commodity shortages tend to lift materials sector ETFs as prices rise.",
       "thesis_source": "spec",
       "ytd_pct": -1.1,
-      "days_running": 250,
+      "days_running": 251,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -10.07,
+      "spy_pct": 7.98,
+      "alpha_pct": -9.08,
       "ret_30d_pct": -0.11,
-      "spy_delta_30d_pct": -0.9,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.02,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLB",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.463,
-            "return_pct": 2.313
+            "confidence": 0.098,
+            "return_pct": 0.491
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.558,
-            "return_pct": -2.792
+            "confidence": 0.837,
+            "return_pct": -4.186
           }
         },
         "summary": "mixed"
@@ -759,27 +759,27 @@
       "rebalance_frequency": "daily",
       "thesis_one_liner": "Spikes in dividend cut announcements signal deteriorating corporate cash flow, recession expectations, and capital preservation; correlates with broad market weakness.",
       "thesis_source": "spec",
-      "ytd_pct": -1.15,
-      "days_running": 217,
+      "ytd_pct": -1.16,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -10.11,
-      "ret_30d_pct": -0.1,
-      "spy_delta_30d_pct": -0.88,
-      "last_snapshot": "2026-12-30",
+      "spy_pct": 7.98,
+      "alpha_pct": -9.14,
+      "ret_30d_pct": -0.11,
+      "spy_delta_30d_pct": 0.02,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLF",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.371,
-            "return_pct": 1.856
+            "confidence": 0.065,
+            "return_pct": 0.326
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.24,
-            "return_pct": -1.199
+            "confidence": 0.42,
+            "return_pct": -2.101
           }
         },
         "summary": "mixed"
@@ -798,26 +798,26 @@
       "thesis_one_liner": "Periods of low volatility contraction in materials ETFs often precede explosive directional moves.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 250,
+      "days_running": 251,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLB",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.463,
-            "return_pct": 2.313
+            "confidence": 0.098,
+            "return_pct": 0.491
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.558,
-            "return_pct": -2.792
+            "confidence": 0.837,
+            "return_pct": -4.186
           }
         },
         "summary": "mixed"
@@ -836,26 +836,26 @@
       "thesis_one_liner": "A spike in last minute flight deal searches indicates spontaneous travel intentions increasing soon.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLY",
         "signals": {
           "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.15,
-            "return_pct": 0.749
+            "direction": "DOWN",
+            "confidence": 0.068,
+            "return_pct": -0.339
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.265,
-            "return_pct": -1.326
+            "confidence": 0.57,
+            "return_pct": -2.848
           }
         },
         "summary": "mixed"
@@ -874,29 +874,29 @@
       "thesis_one_liner": "Spikes in reported warehouse worker injuries signal labor market stress, wage pressure, and operational cost escalation in logistics; presages margin compression.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLI",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.285,
-            "return_pct": 1.427
+            "confidence": 0.174,
+            "return_pct": 0.871
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.328,
-            "return_pct": 1.64
+            "direction": "DOWN",
+            "confidence": 0.185,
+            "return_pct": -0.927
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -912,29 +912,29 @@
       "thesis_one_liner": "Increased seismic activity near key ports can disrupt freight logistics and shipping throughput.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLI",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.285,
-            "return_pct": 1.427
+            "confidence": 0.174,
+            "return_pct": 0.871
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.328,
-            "return_pct": 1.64
+            "direction": "DOWN",
+            "confidence": 0.185,
+            "return_pct": -0.927
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -950,29 +950,29 @@
       "thesis_one_liner": "Growing searches for solar installation delays indicate supply chain bottlenecks impacting green energy demand.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLE",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.846,
-            "return_pct": 4.228
+            "confidence": 0.397,
+            "return_pct": 1.985
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.421,
-            "return_pct": 2.107
+            "direction": "DOWN",
+            "confidence": 0.001,
+            "return_pct": -0.003
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -988,29 +988,29 @@
       "thesis_one_liner": "Increased freight train delay searches indicate supply chain slowdowns impacting industrial logistics.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLI",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.285,
-            "return_pct": 1.427
+            "confidence": 0.174,
+            "return_pct": 0.871
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.328,
-            "return_pct": 1.64
+            "direction": "DOWN",
+            "confidence": 0.185,
+            "return_pct": -0.927
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -1026,29 +1026,29 @@
       "thesis_one_liner": "Growing interest in warehouse automation jobs signals rising automation adoption reducing labor demand.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLI",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.285,
-            "return_pct": 1.427
+            "confidence": 0.174,
+            "return_pct": 0.871
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.328,
-            "return_pct": 1.64
+            "direction": "DOWN",
+            "confidence": 0.185,
+            "return_pct": -0.927
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -1064,29 +1064,29 @@
       "thesis_one_liner": "Rising searches for truck driver shortage indicate labor tightness impacting freight logistics and supply chain.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLI",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.285,
-            "return_pct": 1.427
+            "confidence": 0.174,
+            "return_pct": 0.871
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.328,
-            "return_pct": 1.64
+            "direction": "DOWN",
+            "confidence": 0.185,
+            "return_pct": -0.927
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -1102,26 +1102,26 @@
       "thesis_one_liner": "Higher demand for moving truck rentals indicates rising residential relocations and housing market activity.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLRE",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.423,
-            "return_pct": 2.117
+            "confidence": 0.023,
+            "return_pct": 0.113
           },
           "momentum_20d": {
             "direction": "UP",
-            "confidence": 0.74,
-            "return_pct": 3.7
+            "confidence": 0.533,
+            "return_pct": 2.665
           }
         },
         "summary": "both_up"
@@ -1140,26 +1140,26 @@
       "thesis_one_liner": "Spikes in pest control searches correlate with seasonal property stress and localized economic downturn; homeowners prioritize pest mitigation when neighborhood conditions deteriorate or rental markets tighten.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLRE",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.423,
-            "return_pct": 2.117
+            "confidence": 0.023,
+            "return_pct": 0.113
           },
           "momentum_20d": {
             "direction": "UP",
-            "confidence": 0.74,
-            "return_pct": 3.7
+            "confidence": 0.533,
+            "return_pct": 2.665
           }
         },
         "summary": "both_up"
@@ -1178,29 +1178,29 @@
       "thesis_one_liner": "Acceleration in charger deployment outside major metro areas signals government subsidy stimulation and broadening EV adoption; correlates with XLE weakness and XLK strength.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLE",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.846,
-            "return_pct": 4.228
+            "confidence": 0.397,
+            "return_pct": 1.985
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.421,
-            "return_pct": 2.107
+            "direction": "DOWN",
+            "confidence": 0.001,
+            "return_pct": -0.003
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -1216,26 +1216,26 @@
       "thesis_one_liner": "When weekly realized volatility contracts below 50% of its 20-week average, a breakout in price often follows.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 245,
+      "days_running": 246,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLB",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.463,
-            "return_pct": 2.313
+            "confidence": 0.098,
+            "return_pct": 0.491
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.558,
-            "return_pct": -2.792
+            "confidence": 0.837,
+            "return_pct": -4.186
           }
         },
         "summary": "mixed"
@@ -1254,26 +1254,26 @@
       "thesis_one_liner": "Lumber futures can experience wild price swings that outpace the broader market, often correcting sharply after a rapid run-up.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 248,
+      "days_running": 249,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLB",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.463,
-            "return_pct": 2.313
+            "confidence": 0.098,
+            "return_pct": 0.491
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.558,
-            "return_pct": -2.792
+            "confidence": 0.837,
+            "return_pct": -4.186
           }
         },
         "summary": "mixed"
@@ -1292,29 +1292,29 @@
       "thesis_one_liner": "A 50%+ weekly spike in realized volatility often precedes strong directional moves in energy stocks.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 245,
+      "days_running": 246,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLE",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.846,
-            "return_pct": 4.228
+            "confidence": 0.397,
+            "return_pct": 1.985
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.421,
-            "return_pct": 2.107
+            "direction": "DOWN",
+            "confidence": 0.001,
+            "return_pct": -0.003
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -1330,26 +1330,26 @@
       "thesis_one_liner": "Sudden increase in emergency food delivery searches signals consumer stress and elevated food demand.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLP",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.454,
-            "return_pct": 2.269
+            "confidence": 0.032,
+            "return_pct": 0.159
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.234,
-            "return_pct": -1.172
+            "confidence": 0.338,
+            "return_pct": -1.691
           }
         },
         "summary": "mixed"
@@ -1368,29 +1368,29 @@
       "thesis_one_liner": "Spikes in EV charger outage searches indicate infrastructure issues creating stress in green tech adoption.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLC",
         "signals": {
           "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.137,
-            "return_pct": 0.686
+            "direction": "DOWN",
+            "confidence": 0.298,
+            "return_pct": -1.488
           },
           "momentum_20d": {
             "direction": "UP",
-            "confidence": 1.0,
-            "return_pct": 6.532
+            "confidence": 0.718,
+            "return_pct": 3.591
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -1406,29 +1406,29 @@
       "thesis_one_liner": "Utilities volatility spikes when energy cost shocks or grid stress events create input price uncertainty; relative volatility surge precedes defensive sector rotation.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLU",
         "signals": {
           "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.35,
-            "return_pct": 1.751
+            "direction": "DOWN",
+            "confidence": 0.042,
+            "return_pct": -0.209
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.178,
-            "return_pct": 0.891
+            "direction": "DOWN",
+            "confidence": 0.245,
+            "return_pct": -1.223
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -1444,29 +1444,29 @@
       "thesis_one_liner": "Rising strike-related searches reflect potential labor disruptions in logistics-heavy sectors.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLI",
         "signals": {
           "momentum_5d": {
             "direction": "UP",
-            "confidence": 0.285,
-            "return_pct": 1.427
+            "confidence": 0.174,
+            "return_pct": 0.871
           },
           "momentum_20d": {
-            "direction": "UP",
-            "confidence": 0.328,
-            "return_pct": 1.64
+            "direction": "DOWN",
+            "confidence": 0.185,
+            "return_pct": -0.927
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     },
     {
@@ -1482,26 +1482,26 @@
       "thesis_one_liner": "Spikes in overdraft fee searches signal liquidity crises and account shortfalls among consumers; precedes weakness in consumer discretionary spending and loan demand.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 217,
+      "days_running": 218,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLY",
         "signals": {
           "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.15,
-            "return_pct": 0.749
+            "direction": "DOWN",
+            "confidence": 0.068,
+            "return_pct": -0.339
           },
           "momentum_20d": {
             "direction": "DOWN",
-            "confidence": 0.265,
-            "return_pct": -1.326
+            "confidence": 0.57,
+            "return_pct": -2.848
           }
         },
         "summary": "mixed"
@@ -1520,29 +1520,29 @@
       "thesis_one_liner": "Cryptocurrency prices often experience sharp sell-offs in times of market stress, signaling a broader retreat from risk assets.",
       "thesis_source": "spec",
       "ytd_pct": 0.0,
-      "days_running": 248,
+      "days_running": 249,
       "beat_spy": false,
-      "spy_pct": 8.97,
-      "alpha_pct": -8.97,
+      "spy_pct": 7.98,
+      "alpha_pct": -7.98,
       "ret_30d_pct": 0.0,
-      "spy_delta_30d_pct": -0.78,
-      "last_snapshot": "2026-12-30",
+      "spy_delta_30d_pct": 0.13,
+      "last_snapshot": "2026-12-31",
       "new_algo_date": null,
       "comparator": {
         "primary_etf": "XLC",
         "signals": {
           "momentum_5d": {
-            "direction": "UP",
-            "confidence": 0.137,
-            "return_pct": 0.686
+            "direction": "DOWN",
+            "confidence": 0.298,
+            "return_pct": -1.488
           },
           "momentum_20d": {
             "direction": "UP",
-            "confidence": 1.0,
-            "return_pct": 6.532
+            "confidence": 0.718,
+            "return_pct": 3.591
           }
         },
-        "summary": "both_up"
+        "summary": "mixed"
       }
     }
   ]
